@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,viewport-fit=cover">
+<title>CoffeeOS Complete</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="intro" class="intro hidden">
+  <button onclick="hideIntro()" class="introSkip">Skip</button>
+  <div class="introCard">
+    <div class="introLogo"></div>
+    <p>CoffeeOS</p>
+    <h1>CoffeeOS</h1>
+    <span>Verified Specialty Coffee Experience Platform</span>
+  </div>
+</div>
+
+<header class="topbar">
+  <button class="circle" onclick="drawer(true)">☰</button>
+  <div class="brand" onclick="go('home')"><span></span><b>CoffeeOS</b></div>
+  <select id="lang" onchange="setLang(this.value)">
+    <option value="ko">한국어</option>
+    <option value="en">English</option>
+    <option value="ja">日本語</option>
+  </select>
+</header>
+
+<aside id="side" class="drawer">
+  <button class="circle close" onclick="drawer(false)">×</button>
+  <div id="sideLinks"></div>
+</aside>
+
+<main id="app"></main>
+<nav id="dock" class="dock"></nav>
+<div id="toast" class="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
